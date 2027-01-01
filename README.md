@@ -1,8 +1,8 @@
 # تشغيل «أثر طيب»
 
-1. ثبّت Flutter، ثم: `flutter create --org com.example athar`
+1. ثبّت Flutter 3.50.4 وJDK 21، ثم: `flutter create --org com.example athar`
 2. انسخ مجلدات `lib` و`android` و`ios` من هنا فوق المشروع الجديد.
-3. داخل المشروع: `flutter pub add home_widget image_picker`
+3. داخل المشروع: `flutter pub add home_widget:0.11.0 image_picker:1.2.4`
 
 ## أندرويد
 - انسخ محتوى `android/manifest-receivers.xml` داخل `<application>` في `android/app/src/main/AndroidManifest.xml`.
