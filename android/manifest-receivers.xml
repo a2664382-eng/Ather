@@ -1,0 +1,12 @@
+<receiver android:name=".AyahWidget" android:label="آية" android:exported="false">
+    <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+    <meta-data android:name="android.appwidget.provider" android:resource="@xml/athar_info" />
+</receiver>
+<receiver android:name=".DhikrWidget" android:label="ذكر" android:exported="false">
+    <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+    <meta-data android:name="android.appwidget.provider" android:resource="@xml/athar_info" />
+</receiver>
+<receiver android:name=".DuaWidget" android:label="صورة" android:exported="false">
+    <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+    <meta-data android:name="android.appwidget.provider" android:resource="@xml/athar_info" />
+</receiver>
